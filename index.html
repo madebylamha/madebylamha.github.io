@@ -21,19 +21,23 @@
             <div class="bento-grid">
                 <div class="card">
                     <h3>صفحات البايو والروابط</h3>
+                   <div class="service-card" onclick="openPreview('bio')"> ... </div>
                     <p>رابط واحد أنيق يجمع كل حساباتك وروابط التواصل الخاصة بك أو بمشروعك.</p>
             </div>
             <div class="card">
                 <h3>المنيو الرقمي</h3>
                 <p>قائمة تفاعلية مرتبة لعرض منتجاتك أو خدماتك مع الأسعار والتفاصيل</p>
+                <div class="service-card" onclick="openPreview('menu')"> ... </div>
             </div>
             <div class="card">
                     <h3>الدعوات الإلكترونية</h3>
                     <p>تصميم صفحات دعوة خاصة لمناسباتك وفعالياتك برابط سهل المشاركة.</p>
+                    <div class="service-card" onclick="openPreview('invite')"> ... </div>
                 </div>
                 <div class="card">
                     <h3>صفحات الأسعار والسياسات</h3>
                     <p>توضيح باقاتك وشروط الطلب والحجز لعملائك بكل وضوح واحترافية.</p>
+                    <div class="service-card" onclick="openPreview('')"> ... </div>
                 </div>
             </div>
         </section>
@@ -49,5 +53,25 @@
     </footer>
     <div id="toast" class="toast"></div>
     <script src="script.js"></script>
+    <div id="previewModal" class="preview-modal" onclick="closePreviewOnOverlay(event)">
+  <div class="preview-container">
+    <div class="preview-top-bar">
+      <span id="previewBadge" class="preview-badge">معاينة حية</span>
+      <button class="close-preview-btn" onclick="closePreview()" aria-label="إغلاق">✕</button>
+    </div>
+
+    <!-- إطار الجوال -->
+    <div class="phone-frame">
+      <div class="phone-notch"></div>
+      <div id="phoneScreen" class="phone-screen"></div>
+    </div>
+
+    <!-- زر الطلب أسفل المعاينة -->
+    <button id="copyOrderBtn" class="order-preview-btn" onclick="copyCurrentOrder()">
+      نسخ رسالة طلب هذا التصميم
+    </button>
+    <p class="preview-hint">تُنسخ الرسالة تلقائياً للصقها في الخاص</p>
+  </div>
+</div>
 </body>
 </html>
