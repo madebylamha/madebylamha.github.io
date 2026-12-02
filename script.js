@@ -65,7 +65,7 @@ const previewsData = {
     `
   },
 
-  pricing: {
+  policy: {
     badge: "نموذج: الأسعار والسياسات",
     orderText: "مرحباً لمحة، حاب أطلب تصميم صفحة أسعار وسياسات لمشروعي.",
     html: `
