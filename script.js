@@ -77,7 +77,22 @@ const previewsData = {
         <div class="mock-pill" style="text-align:right;">🔄 <strong>الاستبدال:</strong> خلال ٣ أيام من الاستلام</div>
       </div>
     `
-  }
+  },
+  pricing: {
+    badge: "نموذج: الأسعار والسياسات",
+    orderText: "مرحباً لمحة، حاب أطلب تصميم صفحة أسعار وسياسات لمشروعي.",
+    html: `
+      <div style="background: linear-gradient(180deg, #ffedd5, #e0f2fe); padding: 14px; border-radius: 16px;">
+        <div class="mock-avatar" style="background:#ffffff; color:#ea580c;">🏷️</div>
+        <h4 class="mock-title">الباقات وسياسة الطلب</h4>
+        <p class="mock-sub">كل التفاصيل بوضوح قبل إتمام طلبك</p>
+        <div class="mock-row"><span>الباقة الأساسية</span><span class="mock-price">79 ر.س</span></div>
+        <div class="mock-row"><span>الباقة المتكاملة + QR</span><span class="mock-price">129 ر.س</span></div>
+        <div class="mock-pill" style="text-align:right; margin-top:8px;">⏱️ <strong>مدة التنفيذ:</strong> ٢ إلى ٣ أيام عمل</div>
+        <div class="mock-pill" style="text-align:right;">💳 <strong>الدفع:</strong> تحويل بنكي لتأكيد الطلب</div>
+      </div>
+    `
+  },
 };
 
 let currentOrderMessage = "";
