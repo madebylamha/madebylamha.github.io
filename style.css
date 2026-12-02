@@ -323,3 +323,7 @@ footer {
   color: #64748b;
   margin: 6px 0 0;
 }
+.service-card {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
