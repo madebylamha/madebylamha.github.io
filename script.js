@@ -64,20 +64,7 @@ const previewsData = {
       </div>
     `
   },
-  policy: {
-    badge: "نموذج: سياسات المتجر",
-    orderText: "مرحباً لمحة، حاب أطلب تصميم صفحة سياسات وأسئلة شائعة لمتجري.",
-    html: `
-      <div style="background: linear-gradient(180deg, #fce7f3, #e0f2fe); padding: 14px; border-radius: 16px;">
-        <div class="mock-avatar" style="background:#ffffff; color:#0369a1;">📋</div>
-        <h4 class="mock-title">سياسات متجر سحابة</h4>
-        <p class="mock-sub">كل ما يهمك قبل إتمام طلبك</p>
-        <div class="mock-pill" style="text-align:right;">⏱️ <strong>مدة التنفيذ:</strong> ٢ إلى ٤ أيام عمل</div>
-        <div class="mock-pill" style="text-align:right;">🚚 <strong>الشحن:</strong> توصيل لجميع مناطق المملكة</div>
-        <div class="mock-pill" style="text-align:right;">🔄 <strong>الاستبدال:</strong> خلال ٣ أيام من الاستلام</div>
-      </div>
-    `
-  },
+
   pricing: {
     badge: "نموذج: الأسعار والسياسات",
     orderText: "مرحباً لمحة، حاب أطلب تصميم صفحة أسعار وسياسات لمشروعي.",
