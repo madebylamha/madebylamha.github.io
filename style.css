@@ -1,0 +1,149 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'ibm plex sans arabic', sans-serif;
+   background-color: rgb(238, 225, 208);
+   color: #221629;
+   line-height: 1.7;
+   padding: 40px 20px;
+}
+header{
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 48px;
+}
+.logo{
+    width: 110px;
+    height: auto;
+    border-radius: 24px;
+    margin-bottom: 16px;
+}
+header h1{
+    font-size: 2rem;
+    font-weight: 700;
+    color: #20111d;
+    margin-bottom: 8px;
+}
+header p{
+    font-size: 1.05rem;
+    color: #475569;
+}
+main {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.services h2,
+.contact h2 {
+    text-align: center;
+    font-size: 1.4rem;
+    margin-bottom: 24px;
+    color: #0f172a;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+    margin-bottom: 48px;
+}
+
+.card {
+    padding: 24px;
+    border-radius: 22px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: #0f172a;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #334155;
+}
+
+
+.card:nth-child(1) {
+    background-color: #e8f5fe;
+}
+
+.card:nth-child(2) {
+    background-color: #fceedb; 
+}
+
+.card:nth-child(3) {
+    background-color: #e3ffed; 
+}
+
+.card:nth-child(4) {
+    background-color: #f0e8f8;
+}
+
+/* قسم التواصل والزر */
+.contact {
+    text-align: center;
+    background-color: #fce7f3;
+    padding: 36px 24px;
+    border-radius: 24px;
+    margin-bottom: 40px;
+}
+
+.contact p {
+    margin-bottom: 20px;
+    color: #334155;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #0f172a;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+.card {
+    cursor: pointer;
+}
+
+.toast {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%) translateY(20px);
+    background-color: #0f172a;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
